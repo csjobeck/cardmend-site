@@ -67,3 +67,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 16px 0; }
 .links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
 footer { border-top: 1px solid var(--line); padding-block: 20px 36px; color: var(--muted); font-size: 0.9rem; }
+
+.store { display: inline-block; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none;
+         padding: 12px 22px; border-radius: 12px; margin-right: 12px; }
+.store:hover { filter: brightness(1.08); }
+.note { color: var(--muted); font-size: 0.95rem; }
